@@ -6,8 +6,8 @@ import (
 
 	"github.com/joho/godotenv"
 
-	"github.com/NishimuraTakuya-nt/go-auth0-login-client/platform/authenticator"
-	"github.com/NishimuraTakuya-nt/go-auth0-login-client/platform/router"
+	"github.com/turquoise-mtis/go-auth0-login-client/platform/authenticator"
+	"github.com/turquoise-mtis/go-auth0-login-client/platform/router"
 )
 
 func main() {

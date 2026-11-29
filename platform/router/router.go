@@ -7,13 +7,13 @@ import (
 	"github.com/gin-contrib/sessions/cookie"
 	"github.com/gin-gonic/gin"
 
-	"github.com/NishimuraTakuya-nt/go-auth0-login-client/platform/authenticator"
-	"github.com/NishimuraTakuya-nt/go-auth0-login-client/platform/middleware"
-	"github.com/NishimuraTakuya-nt/go-auth0-login-client/web/app/callback"
-	"github.com/NishimuraTakuya-nt/go-auth0-login-client/web/app/home"
-	"github.com/NishimuraTakuya-nt/go-auth0-login-client/web/app/login"
-	"github.com/NishimuraTakuya-nt/go-auth0-login-client/web/app/logout"
-	"github.com/NishimuraTakuya-nt/go-auth0-login-client/web/app/user"
+	"github.com/turquoise-mtis/go-auth0-login-client/platform/authenticator"
+	"github.com/turquoise-mtis/go-auth0-login-client/platform/middleware"
+	"github.com/turquoise-mtis/go-auth0-login-client/web/app/callback"
+	"github.com/turquoise-mtis/go-auth0-login-client/web/app/home"
+	"github.com/turquoise-mtis/go-auth0-login-client/web/app/login"
+	"github.com/turquoise-mtis/go-auth0-login-client/web/app/logout"
+	"github.com/turquoise-mtis/go-auth0-login-client/web/app/user"
 )
 
 // New registers the routes and returns the router.

@@ -11,7 +11,7 @@ import (
 	"github.com/gin-gonic/gin"
 	"golang.org/x/oauth2"
 
-	"github.com/NishimuraTakuya-nt/go-auth0-login-client/platform/authenticator"
+	"github.com/turquoise-mtis/go-auth0-login-client/platform/authenticator"
 )
 
 // Handler for our login.
