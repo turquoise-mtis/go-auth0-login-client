@@ -9,7 +9,7 @@ import (
 	"github.com/gin-contrib/sessions"
 	"github.com/gin-gonic/gin"
 
-	"github.com/NishimuraTakuya-nt/go-auth0-login-client/platform/authenticator"
+	"github.com/turquoise-mtis/go-auth0-login-client/platform/authenticator"
 )
 
 // Handler for our callback.
